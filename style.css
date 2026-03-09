@@ -1,0 +1,348 @@
+/* عام للجميع */
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f0eb;
+    color: #3e2f2f;
+    direction: rtl; /* النص من اليمين لليسار */
+}
+
+/* الهيدر */
+header {
+    background-color: #8b5e3c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* الصفحة الرئيسية - خلفية كبيرة */
+.hero {
+    height: 90vh;
+    background: url('../images/images.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 80px;
+    position: relative;
+    color: white;
+}
+
+/* تقليل الضباب على الخلفية */
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(92, 62, 62, 0.3);
+    top: 0;
+    left: 0;
+}
+
+/* نص الصفحة الرئيسية */
+.hero-text {
+    position: relative;
+    z-index: 1;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    color: #f5f0eb;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(250, 248, 248, 0.6);
+    color: #000;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-shadow: 2px 2px 8px rgba(255, 255, 255, 0.6);
+}
+
+/* زر الحجز */
+.btn {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: #080808;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #6d3e3e;
+}
+
+/* الأقسام العامة */
+section {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+    text-align: right;
+}
+
+h2 {
+    margin-top: 20px;
+    color: #723e3e;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* البطاقات في الخدمات والحزم */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #efd9c1;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    text-align: right;
+}
+
+/* الصور العادية للصفحات الفرعية */
+img.regular-image {
+    width: 100%;
+    max-width: 800px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* النماذج */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+/* أزرار عامة */
+button {
+    background-color: #8b5e3c;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #5a3e36;
+}
+
+/* الفوتر */
+footer {
+    background-color: #8b5e3c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.text-controls i{
+font-size:20px;
+margin:10px;
+cursor:pointer;
+}
+
+.social i{
+font-size:22px;
+margin:10px;
+}
+.text-controls i{
+
+font-size:20px;
+
+margin:5px;
+
+cursor:pointer;
+
+}
+
+.about-cards{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+.about-card{
+
+background:#f5f5f5;
+
+padding:20px;
+
+width:250px;
+
+border-radius:10px;
+
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+
+text-align:center;
+
+}
+
+.about-card img{
+
+width:100%;
+
+border-radius:10px;
+
+margin-bottom:10px;
+
+}
+
+.social i{
+
+font-size:22px;
+
+margin:10px;
+
+}
+.service-cards{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+.service-card{
+
+background:#f5f5f5;
+
+padding:20px;
+
+width:220px;
+
+border-radius:10px;
+
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+
+text-align:center;
+
+}
+.package-cards{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+.package-card{
+
+background:#f5f5f5;
+
+padding:20px;
+
+width:250px;
+
+border-radius:10px;
+
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+
+text-align:center;
+
+}
+
+.package-card img{
+
+width:100%;
+
+border-radius:10px;
+
+margin-bottom:10px;
+
+}
+.contact-box{
+
+background:#f5f5f5;
+
+padding:25px;
+
+width:300px;
+
+margin:auto;
+
+border-radius:10px;
+
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+
+text-align:center;
+
+}
+
+.contact-box input,
+.contact-box textarea{
+
+width:100%;
+
+padding:10px;
+
+margin:10px 0;
+
+border:1px solid #ccc;
+
+border-radius:5px;
+
+}
+
+.contact-box button{
+
+background:#8b5e3c;
+
+color:white;
+
+border:none;
+
+padding:10px 20px;
+
+cursor:pointer;
+
+border-radius:5px;
+
+}
